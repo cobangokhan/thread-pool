@@ -1,0 +1,3 @@
+Sistem programlama projesi icin ornek metin dosyasidir.
+Burada birden fazla satir ve karakter bulunur.
+Thread pool bunu paralel olarak okuyacaktir.

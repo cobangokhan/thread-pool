@@ -1,0 +1,16 @@
+# Derleme ciktisi
+thread_pool
+*.o
+*.obj
+
+# Log dosyasi
+log.txt
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Test outputs
+*.out

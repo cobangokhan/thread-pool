@@ -1,0 +1,11 @@
+# Test gorev listesi
+PRIME 97
+PRIME 100
+PRIME 7919
+LINECOUNT test_files/file1.txt
+CHARCOUNT test_files/file2.txt
+LINECOUNT test_files/file3.txt
+PRIME 9973
+CHARCOUNT test_files/file1.txt
+PRIME 2
+PRIME 1000003
